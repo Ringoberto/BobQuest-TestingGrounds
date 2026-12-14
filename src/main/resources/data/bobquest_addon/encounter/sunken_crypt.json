@@ -1,0 +1,43 @@
+{
+  "structures": [
+    "bobquest_addon:sunken_crypt"
+  ],
+  "guards": [
+    {
+      "type": "minecraft:skeleton",
+      "weight": 3,
+      "equipment": {
+        "mainhand": "minecraft:bow",
+        "head": "minecraft:iron_helmet"
+      }
+    },
+    {
+      "type": "minecraft:wither_skeleton",
+      "weight": 2,
+      "equipment": {
+        "mainhand": "minecraft:stone_sword",
+        "head": "minecraft:iron_helmet"
+      }
+    }
+  ],
+  "min_guards": 4,
+  "max_guards": 6,
+  "leader": {
+    "type": "minecraft:wither_skeleton",
+    "health": 3.2,
+    "equipment": {
+      "mainhand": "minecraft:diamond_sword",
+      "head": "minecraft:diamond_helmet"
+    }
+  },
+  "leader_names": [
+    "Crypt Warden Vael",
+    "Gravekeeper Orin",
+    "Bone-Lord Cassian"
+  ],
+  "loot": [
+    "bobquest_addon:chests/stash_tier_1",
+    "bobquest_addon:chests/stash_tier_2",
+    "bobquest_addon:chests/stash_tier_3"
+  ]
+}

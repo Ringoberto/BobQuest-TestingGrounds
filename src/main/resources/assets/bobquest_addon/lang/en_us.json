@@ -9,5 +9,9 @@
   "bobquest_addon.configuration.items": "Item List",
   "bobquest_addon.configuration.logDirtBlock": "Log Dirt Block",
   "bobquest_addon.configuration.magicNumberIntroduction": "Magic Number Text",
-  "bobquest_addon.configuration.magicNumber": "Magic Number"
+  "bobquest_addon.configuration.magicNumber": "Magic Number",
+
+  "place.bobquest_addon.roadside_tollhouse": "Roadside Tollhouse",
+  "place.bobquest_addon.forgotten_chapel": "Forgotten Chapel",
+  "place.bobquest_addon.sunken_crypt": "Sunken Crypt"
 }

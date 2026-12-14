@@ -1,0 +1,12 @@
+{
+  "values": [
+    "minecraft:bread",
+    "minecraft:apple",
+    "minecraft:torch",
+    "minecraft:arrow",
+    "minecraft:leather",
+    "minecraft:iron_nugget",
+    "minecraft:copper_ingot",
+    "bobquest_addon:example_item"
+  ]
+}

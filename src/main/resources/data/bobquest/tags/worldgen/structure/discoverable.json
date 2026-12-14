@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "bobquest_addon:roadside_tollhouse",
+    "bobquest_addon:forgotten_chapel",
+    "bobquest_addon:sunken_crypt"
+  ]
+}

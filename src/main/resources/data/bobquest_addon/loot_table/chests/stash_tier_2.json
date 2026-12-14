@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "type": "minecraft:uniform", "min": 4, "max": 6 },
+      "entries": [
+        { "type": "minecraft:tag", "name": "bobquest_addon:tier_2_loot", "expand": true, "weight": 6 },
+        { "type": "minecraft:item", "name": "minecraft:book", "weight": 3, "functions": [{ "function": "minecraft:enchant_with_levels", "levels": { "type": "minecraft:uniform", "min": 10, "max": 20 }, "options": "#minecraft:on_random_loot" }] },
+        { "type": "minecraft:item", "name": "minecraft:diamond", "weight": 2 }
+      ]
+    }
+  ]
+}

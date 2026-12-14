@@ -1,0 +1,40 @@
+{
+  "structures": [
+    "bobquest_addon:roadside_tollhouse"
+  ],
+  "guards": [
+    {
+      "type": "minecraft:pillager",
+      "weight": 4,
+      "equipment": {
+        "mainhand": "minecraft:crossbow"
+      }
+    },
+    {
+      "type": "minecraft:vindicator",
+      "weight": 1,
+      "equipment": {
+        "mainhand": "minecraft:iron_axe"
+      }
+    }
+  ],
+  "min_guards": 2,
+  "max_guards": 4,
+  "leader": {
+    "type": "minecraft:vindicator",
+    "health": 2.2,
+    "equipment": {
+      "mainhand": "minecraft:iron_axe"
+    }
+  },
+  "leader_names": [
+    "Tollkeeper Bram",
+    "Gatewarden Pike",
+    "Taxman Kell"
+  ],
+  "loot": [
+    "bobquest_addon:chests/stash_tier_1",
+    "bobquest_addon:chests/stash_tier_2",
+    "bobquest_addon:chests/stash_tier_3"
+  ]
+}

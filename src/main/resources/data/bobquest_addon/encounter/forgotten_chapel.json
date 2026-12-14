@@ -1,0 +1,43 @@
+{
+  "structures": [
+    "bobquest_addon:forgotten_chapel"
+  ],
+  "guards": [
+    {
+      "type": "minecraft:skeleton",
+      "weight": 3,
+      "equipment": {
+        "mainhand": "minecraft:bow",
+        "head": "minecraft:iron_helmet"
+      }
+    },
+    {
+      "type": "minecraft:zombie",
+      "weight": 2,
+      "equipment": {
+        "mainhand": "minecraft:iron_sword",
+        "head": "minecraft:chainmail_helmet"
+      }
+    }
+  ],
+  "min_guards": 3,
+  "max_guards": 5,
+  "leader": {
+    "type": "minecraft:skeleton",
+    "health": 2.6,
+    "equipment": {
+      "mainhand": "minecraft:iron_sword",
+      "head": "minecraft:golden_helmet"
+    }
+  },
+  "leader_names": [
+    "Brother Hollow",
+    "Chaplain Thorne",
+    "Acolyte Maren"
+  ],
+  "loot": [
+    "bobquest_addon:chests/stash_tier_1",
+    "bobquest_addon:chests/stash_tier_2",
+    "bobquest_addon:chests/stash_tier_3"
+  ]
+}
