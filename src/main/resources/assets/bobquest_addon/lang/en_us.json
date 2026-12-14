@@ -1,0 +1,13 @@
+{
+  "itemGroup.bobquest_addon": "BobQuest Addon Tab",
+  "block.bobquest_addon.example_block": "Example Block",
+  "item.bobquest_addon.example_item": "Example Item",
+
+  "bobquest_addon.configuration.title": "BobQuest Addon Configs",
+  "bobquest_addon.configuration.section.bobquest_addon.common.toml": "BobQuest Addon Configs",
+  "bobquest_addon.configuration.section.bobquest_addon.common.toml.title": "BobQuest Addon Configs",
+  "bobquest_addon.configuration.items": "Item List",
+  "bobquest_addon.configuration.logDirtBlock": "Log Dirt Block",
+  "bobquest_addon.configuration.magicNumberIntroduction": "Magic Number Text",
+  "bobquest_addon.configuration.magicNumber": "Magic Number"
+}
