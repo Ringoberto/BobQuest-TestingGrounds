@@ -23,4 +23,6 @@
 
 ## Parallel Work & Verification
 - If working via Cline in the `../bobquest_addon-qwen` worktree (`qwen-content` branch), focus on datapack JSON, loot tables, encounters, tags, and `en_us.json` text. Avoid modifying core Java registries unless explicitly asked.
-- Always verify changes locally using `.\gradlew.bat build` before finishing tasks.
+- Use Cline's built-in file tools (`read_file`, `list_files`, `search_files`, `write_to_file`, `replace_in_file`) for exploring and editing files—do NOT run `dir /s /b`, `findstr`, or `ls` shell commands to explore the repo.
+- The terminal on this PC is Windows PowerShell 5.1: never use `&&` (use `;` or separate commands).
+- Always run `java tools/GenerateOverDer.java` and `.\gradlew.bat build` from the repository root (`C:\Users\Home\bobquest_addon-qwen`) before finishing tasks.
