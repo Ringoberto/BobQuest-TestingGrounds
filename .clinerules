@@ -1,0 +1,25 @@
+# BobQuest: Over Der Addon — Development Rules
+
+- You are building `bobquest_addon` ("BobQuest Addon: Over Der"), a standalone NeoForge 1.21.1 addon for Bobquest (`com.bobquest.addon`).
+- Core Bobquest repository is cloned side-by-side at `../bobquest` (READ-ONLY).
+- NEVER edit, move, or delete files in `../bobquest`.
+- Only read specific reference files in `../bobquest` as needed; avoid dumping entire directories into context.
+
+## Key Reference Paths in `../bobquest`
+- `../bobquest/docs/IDEAS.md` — Expansion concepts ("Bobquest: Over Der").
+- `../bobquest/docs/STRUCTURES.md` — Biome palettes, structure conventions, and mod place lists.
+- `../bobquest/src/main/java/dev/bobquest/encounter/CLAUDE.md` — Exact JSON schema and rules for `encounter/*.json`.
+- `../bobquest/src/main/resources/data/bobquest/encounter/` — Example encounter JSONs (`lookout.json`, `bandit_camp.json`, etc.).
+- `../bobquest/src/main/resources/data/bobquest/loot_table/chests/` — Example chest loot tables (`place_near.json`, `stash_near.json`, `ruins.json`).
+- `../bobquest/src/main/resources/data/bobquest/tags/worldgen/structure/` — Structure tags (`discoverable.json`, `dungeons.json`, `towers.json`, `other_mod_places.json`).
+
+## Addon Integration Conventions
+- **Discovery & Naming**: Add custom or third-party structures to `src/main/resources/data/bobquest/tags/worldgen/structure/discoverable.json` (and category tags like `dungeons.json` or `towers.json` where appropriate). Put third-party mod entries as `{"id": "...", "required": false}` and keep `"replace": false` on all shared `bobquest` tags.
+- **Place Localization**: Name discovered places in `src/main/resources/assets/bobquest_addon/lang/en_us.json` using `"place.<namespace>.<structure_path>"`.
+- **Encounters**: Put guarded encounter definitions in `src/main/resources/data/bobquest_addon/encounter/<name>.json`.
+- **Loot Tables**: Put chest and stash loot tables under `src/main/resources/data/bobquest_addon/loot_table/chests/<name>.json` so Bobquest adds coins automatically.
+- **Danger-Tier Item Tags**: Maintain `tier_1_loot.json`, `tier_2_loot.json`, and `tier_3_loot.json` under `src/main/resources/data/bobquest_addon/tags/item/`.
+
+## Parallel Work & Verification
+- If working via Cline in the `../bobquest_addon-qwen` worktree (`qwen-content` branch), focus on datapack JSON, loot tables, encounters, tags, and `en_us.json` text. Avoid modifying core Java registries unless explicitly asked.
+- Always verify changes locally using `.\gradlew.bat build` before finishing tasks.
