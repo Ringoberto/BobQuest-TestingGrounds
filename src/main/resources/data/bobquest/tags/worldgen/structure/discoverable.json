@@ -3,6 +3,9 @@
   "values": [
     "bobquest_addon:roadside_tollhouse",
     "bobquest_addon:forgotten_chapel",
-    "bobquest_addon:sunken_crypt"
+    "bobquest_addon:sunken_crypt",
+    "bobquest_addon:poachers_blind",
+    "bobquest_addon:smugglers_dock",
+    "bobquest_addon:ash_ward_spire"
   ]
 }

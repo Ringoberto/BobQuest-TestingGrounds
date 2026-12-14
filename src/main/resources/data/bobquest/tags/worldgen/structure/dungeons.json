@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "bobquest_addon:forgotten_chapel",
-    "bobquest_addon:sunken_crypt"
+    "bobquest_addon:sunken_crypt",
+    "bobquest_addon:ash_ward_spire"
   ]
 }

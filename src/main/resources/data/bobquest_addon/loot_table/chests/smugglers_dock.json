@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": { "type": "minecraft:uniform", "min": 3, "max": 6 },
+      "entries": [
+        { "type": "minecraft:tag", "name": "bobquest_addon:tier_2_loot", "expand": true, "weight": 5 },
+        { "type": "minecraft:item", "name": "minecraft:emerald", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 5 } }] },
+        { "type": "minecraft:item", "name": "minecraft:gold_ingot", "weight": 3, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 5 } }] },
+        { "type": "minecraft:item", "name": "minecraft:compass", "weight": 2 },
+        { "type": "minecraft:item", "name": "minecraft:spyglass", "weight": 2 },
+        { "type": "minecraft:item", "name": "minecraft:book", "weight": 3, "functions": [{ "function": "minecraft:enchant_with_levels", "levels": { "type": "minecraft:uniform", "min": 8, "max": 18 }, "options": "#minecraft:on_random_loot" }] }
+      ]
+    }
+  ]
+}

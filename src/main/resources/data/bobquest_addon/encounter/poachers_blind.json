@@ -1,0 +1,41 @@
+{
+  "structures": [
+    "bobquest_addon:poachers_blind"
+  ],
+  "guards": [
+    {
+      "type": "minecraft:pillager",
+      "weight": 3,
+      "equipment": {
+        "mainhand": "minecraft:crossbow"
+      }
+    },
+    {
+      "type": "minecraft:skeleton",
+      "weight": 2,
+      "equipment": {
+        "mainhand": "minecraft:bow"
+      }
+    }
+  ],
+  "min_guards": 2,
+  "max_guards": 3,
+  "leader": {
+    "type": "minecraft:pillager",
+    "health": 2.0,
+    "equipment": {
+      "mainhand": "minecraft:crossbow",
+      "head": "minecraft:leather_helmet"
+    }
+  },
+  "leader_names": [
+    "Snaremaster Fen",
+    "Poacher Holt",
+    "Bowyer Reed"
+  ],
+  "loot": [
+    "bobquest_addon:chests/stash_tier_1",
+    "bobquest_addon:chests/stash_tier_2",
+    "bobquest_addon:chests/stash_tier_3"
+  ]
+}
